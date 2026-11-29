@@ -185,11 +185,6 @@ This dashboard helps business stakeholders to:
 - Understand payment method and sales channel contributions.
 - Make data-driven business decisions.
 
-## 📁 Project Files
-
-- `Ecommerce_PowerBI_Practice_Project.xlsx` – Source dataset containing Fact and Dimension tables.
-- `E-Commerce Sales & Business Analytics Dashboard.pbix` – Power BI dashboard file.
-
 ## 👨‍💻 Author
 
 **Piyush Mamodia**
