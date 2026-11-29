@@ -83,16 +83,16 @@ Implemented a **Star Schema Data Model** by connecting six dimension tables with
 
 Relationships:
 
-- DimDate → FactSales
-- DimCustomer → FactSales
-- DimProduct → FactSales
-- DimGeography → FactSales
-- DimPayment → FactSales
-- DimChannel → FactSales
+- FactSales → DimDate
+- FactSales → DimCustomer
+- FactSales → DimProduct
+- FactSales → DimGeography
+- FactSales → DimPayment
+- FactSales → DimChannel
 
 Relationship configuration:
 
-- Cardinality: One-to-Many (1:\*)
+- Cardinality: Many-to-One (*:\1)
 - Cross Filter Direction: Single
 - Active Relationships: Yes
 
