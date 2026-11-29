@@ -1,6 +1,4 @@
-# PowerBI-E-Commerce_Sales_Analysis
 # 🛒 E-Commerce Sales \& Business Analytics Dashboard | Power BI
-
 ## 📌 Project Overview
 
 This project focuses on analyzing e-commerce business performance using Microsoft Power BI. The dashboard provides insights into sales, profit, orders, customers, product categories, geographical performance, payment methods, and sales channels.
@@ -194,3 +192,5 @@ This dashboard helps business stakeholders to:
 **Piyush Mamodia**
 
 Aspiring Data Analyst | SQL | Power BI | Advanced Excel
+
+
