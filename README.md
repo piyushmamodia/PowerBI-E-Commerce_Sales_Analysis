@@ -5,7 +5,8 @@ This project focuses on analyzing e-commerce business performance using Microsof
 
 The objective of this project is to transform raw e-commerce transactional data into meaningful business insights using data cleaning, data modeling, DAX calculations, and interactive visualizations.
 
-
+## Dashboard Preview
+https://github.com/piyushmamodia/PowerBI-E-Commerce_Sales_Analysis/blob/ece061994e9ea329fe1a40729fea490eabf13933/Screenshot%20(7).png
 
 ## 🎯 Business Objectives
 
