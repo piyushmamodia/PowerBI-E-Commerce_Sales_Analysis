@@ -5,9 +5,7 @@ This project focuses on analyzing e-commerce business performance using Microsof
 
 The objective of this project is to transform raw e-commerce transactional data into meaningful business insights using data cleaning, data modeling, DAX calculations, and interactive visualizations.
 
-## 📊 Dashboard Preview
 
-![E-Commerce Dashboard](Screenshots/Ecommerce_Dashboard.png)
 
 ## 🎯 Business Objectives
 
